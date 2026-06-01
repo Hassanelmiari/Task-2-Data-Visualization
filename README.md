@@ -40,12 +40,11 @@ Create visualizations that communicate meaningful business insights and demonstr
 
 ## Files Included
 
-* Sample - Superstore.csv
-* Task 2 Dashboard Screenshot.png
-* Task 2 Report.pdf
-* summary_of_changes.txt
+* Sample-Superstore.csv
+* Dashboard_Screenshot.png
+* summary_of_changes_task_2.txt
 * README.md
-* PowerBI_Dashboard.pbix
+* Hassan_El_Miari_PowerBI_Dashboard.pbix
 
 ## Outcome
 
