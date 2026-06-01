@@ -1,0 +1,51 @@
+# DATA VISUALIZATION SUMMARY
+
+Dataset: Sample - Superstore.csv
+Created by: Hassan El Miari
+Date: June 1, 2026
+
+VISUALIZATION STEPS PERFORMED:
+
+1. KPI CREATION:
+
+   * Created Total Sales KPI card
+   * Created Total Profit KPI card
+
+2. SALES TREND ANALYSIS:
+
+   * Built line chart to analyze monthly sales performance
+   * Identified sales fluctuations throughout the year
+
+3. CATEGORY ANALYSIS:
+
+   * Created Sales by Category bar chart
+   * Created Profit by Category bar chart
+   * Compared category performance based on revenue and profitability
+
+4. REGIONAL ANALYSIS:
+
+   * Created Sales by Region bar chart
+   * Compared regional sales performance
+
+5. DASHBOARD DESIGN:
+
+   * Added dashboard title
+   * Organized visuals into a clean dashboard layout
+   * Applied data labels to improve readability
+   * Maintained a simple and uncluttered design
+
+6. INTERACTIVE FILTERING:
+
+   * Added Category slicer for dashboard interactivity
+   * Enabled dynamic filtering across visualizations
+
+KEY FINDINGS:
+
+* Technology generated the highest sales and profit.
+* West region achieved the highest sales performance.
+* November recorded the highest monthly sales.
+* Furniture generated lower profit compared to Technology despite strong sales.
+* South region recorded the lowest sales performance.
+
+RESULT:
+An interactive sales dashboard was created to support business decision-making through visual storytelling and performance analysis.
